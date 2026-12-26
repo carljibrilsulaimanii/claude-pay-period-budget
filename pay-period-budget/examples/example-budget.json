@@ -1,0 +1,33 @@
+{
+  "as_of": "2030-01-10",
+  "balance": 3200,
+  "cushion": 500,
+  "periods": 8,
+  "savings_per_check": 200,
+  "pay": {
+    "amount": 2400,
+    "every": "semimonthly",
+    "days": [15, "last"],
+    "holidays": ["2030-01-21", "2030-02-18"]
+  },
+  "bills": [
+    {"name": "Rent", "amount": 1300, "day": 3},
+    {"name": "Child care", "amount": 90, "every": "weekly", "weekday": "fri"},
+    {"name": "Car loan", "amount": 310, "day": 12},
+    {"name": "Car insurance", "amount": 145, "day": 13},
+    {"name": "Phone", "amount": 60, "day": 10},
+    {"name": "Electric", "amount": 95, "day": 28},
+    {"name": "Card minimums", "amount": 85, "day": 18},
+    {"name": "Laptop plan", "amount": 75, "day": 25, "ends": "2030-03-25"},
+    {"name": "Tax plan", "amount": 100, "day": 20, "starts": "2030-02-20"},
+    {"name": "Gym annual fee", "amount": 48, "every": "yearly", "month": 6, "day": 1}
+  ],
+  "living": [
+    {"name": "Groceries", "amount": 550},
+    {"name": "Gas and parking", "amount": 140}
+  ],
+  "one_time": [
+    {"name": "Car registration", "amount": 60, "date": "2030-02-05"}
+  ],
+  "cash_moves": []
+}

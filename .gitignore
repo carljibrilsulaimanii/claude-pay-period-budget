@@ -1,0 +1,6 @@
+# Your own budget holds your income and bills. Never commit it.
+budget.json
+budget.csv
+*.local.json
+.venv/
+__pycache__/
